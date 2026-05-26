@@ -1,0 +1,164 @@
+@import url("https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── CSS custom property for primary colour ────────────────────────────── */
+:root {
+  --primary:        #8b5cf6;
+  --primary-light:  #a78bfa;
+  --primary-dark:   #7c3aed;
+  --primary-glow:   rgba(139, 92, 246, 0.25);
+}
+
+/* ─── Typography helpers ────────────────────────────────────────────────── */
+.cursive {
+  font-family: "Cedarville Cursive", cursive;
+}
+
+/* ─── Welcome / "My Tech Stack" badge ───────────────────────────────────── */
+.Welcome-text {
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.4),
+      rgba(255, 255, 255, 0.4)
+    ),
+    linear-gradient(90.01deg, #a78bfa 0.01%, #8b5cf6 50.01%, #a78bfa 100%);
+  background-blend-mode: normal, screen;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.Welcome-box {
+  isolation: isolate;
+  overflow: hidden;
+  align-items: center;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border-radius: 32px;
+  box-shadow: inset 0 -7px 11px rgba(139, 92, 246, 0.12);
+  display: flex;
+  position: relative;
+  width: max-content;
+  transition: 0.45s cubic-bezier(0.6, 0.6, 0, 1) box-shadow;
+}
+
+/* ─── Primary gradient text ─────────────────────────────────────────────── */
+.primary-gradient-text {
+  background: linear-gradient(90deg, #8b5cf6, #a78bfa, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ─── Primary / ghost buttons ────────────────────────────────────────────── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 26px;
+  background: #8b5cf6;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.92rem;
+  border-radius: 6px;
+  border: 2px solid #8b5cf6;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.btn-primary:hover {
+  background: transparent;
+  color: #8b5cf6;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(139, 92, 246, 0.3);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 26px;
+  background: transparent;
+  color: #e4e4e4;
+  font-weight: 600;
+  font-size: 0.92rem;
+  border-radius: 6px;
+  border: 2px solid rgba(139, 92, 246, 0.4);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+.btn-ghost:hover {
+  border-color: #8b5cf6;
+  color: #8b5cf6;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(139, 92, 246, 0.15);
+}
+
+/* ─── Scrollbar ──────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #030014; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #8b5cf6, #7c3aed);
+  border-radius: 99px;
+}
+
+/* ─── Skill bar fill transition ──────────────────────────────────────────── */
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #7c3aed, #8b5cf6, #a78bfa);
+  border-radius: 99px;
+  width: 0%;
+  transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ─── Typewriter cursor blink ────────────────────────────────────────────── */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+.cursor-blink {
+  animation: blink 0.9s step-start infinite;
+}
+
+/* ─── Pulse animation for "Available" dot ────────────────────────────────── */
+@keyframes available-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7); }
+  50%       { box-shadow: 0 0 0 7px rgba(76, 175, 80, 0); }
+}
+.dot-pulse {
+  animation: available-pulse 2s ease-in-out infinite;
+}
+
+/* ─── Card gradient + glow ───────────────────────────────────────────────── */
+.card-gradient {
+  background: linear-gradient(135deg, #1c1929 0%, #141414 50%, #0f0f0f 100%);
+}
+.card-gradient-hover:hover {
+  box-shadow:
+    0 0 0 1px rgba(139, 92, 246, 0.4),
+    0 0 30px rgba(139, 92, 246, 0.2),
+    0 16px 48px rgba(0, 0, 0, 0.5);
+}
+
+/* ─── Reveal animation ───────────────────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── Mobile helpers ─────────────────────────────────────────────────────── */
+@media (max-width: 640px) {
+  .mobile-full { width: 100% !important; }
+  .mobile-center { text-align: center !important; }
+}
