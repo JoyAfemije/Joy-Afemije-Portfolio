@@ -47,7 +47,7 @@ export const Contact = () => {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
-          access_key: "7ef6c809-c6ad-438c-bc65-3ef1de4dd2c4",
+          access_key: process.env.NEXT_PUBLIC_WEB3FORMS_KEY!,
           name,
           email,
           subject: "Portfolio Contact",
