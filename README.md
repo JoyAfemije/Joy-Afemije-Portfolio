@@ -65,6 +65,8 @@ space-portfolio/
     |-- motion.ts
     |-- utils.ts
   |- public/
+  |- scripts/
+    |-- take-screenshots.mjs
   |- .eslintrc.json
   |- .gitignore
   |- eslint.config.mjs
@@ -117,6 +119,10 @@ You might encounter some bugs while using this app. You are more than welcome to
 Useful resources and dependencies that are used in Space Portfolio.
 
 <!--- DEPENDENCIES_START --->
+- [@fortawesome/fontawesome-svg-core](https://www.npmjs.com/package/@fortawesome/fontawesome-svg-core): ^7.2.0
+- [@fortawesome/free-brands-svg-icons](https://www.npmjs.com/package/@fortawesome/free-brands-svg-icons): ^7.2.0
+- [@fortawesome/free-solid-svg-icons](https://www.npmjs.com/package/@fortawesome/free-solid-svg-icons): ^7.2.0
+- [@fortawesome/react-fontawesome](https://www.npmjs.com/package/@fortawesome/react-fontawesome): ^3.3.1
 - [@heroicons/react](https://www.npmjs.com/package/@heroicons/react): ^2.2.0
 - [@react-three/drei](https://www.npmjs.com/package/@react-three/drei): ^10.7.7
 - [@react-three/fiber](https://www.npmjs.com/package/@react-three/fiber): ^9.6.1
@@ -130,6 +136,7 @@ Useful resources and dependencies that are used in Space Portfolio.
 - [framer-motion](https://www.npmjs.com/package/framer-motion): ^12.39.0
 - [next](https://www.npmjs.com/package/next): 16.2.6
 - [postcss](https://www.npmjs.com/package/postcss): ^8
+- [puppeteer](https://www.npmjs.com/package/puppeteer): ^25.1.0
 - [react](https://www.npmjs.com/package/react): 19.2.6
 - [react-dom](https://www.npmjs.com/package/react-dom): 19.2.6
 - [react-icons](https://www.npmjs.com/package/react-icons): ^5.6.0
